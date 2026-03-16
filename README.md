@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👨🏻‍💻 Welcome to Lucas's lab!
 
-<!--
-**LucasReisVillasBoas/LucasReisVillasBoas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Fullstack Developer** focused on building scalable applications, high-performance APIs and data-driven platforms.
 
-Here are some ideas to get you started:
+I enjoy designing robust architectures, building reliable systems and turning complex business problems into simple and scalable software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,go,java,react,nextjs,vue,reactnative,postgres,mongodb,docker,aws" />
+</p>
+
+---
+
+### ⚙️ What I Like Building
+
+* Scalable backend systems  
+* Data platforms and analytics dashboards  
+* APIs and distributed systems  
+* Automation and integrations  
+* Modern web applications  
+* Mobile applications for **iOS and Android**
+
+---
+
+### 🌎 Contact
+
+📧 [lucas.reisvb@gmail.com](mailto:lucas.reisvb@gmail.com)
+</br>
+🇧🇷 Brazil
+
+---
+
+⭐ Always building, always learning.
